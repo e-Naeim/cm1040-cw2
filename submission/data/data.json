@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "History of the Internet in Egypt (1998–Present)",
+    "author": "Emad Attia",
+    "lastUpdated": "2026-02-21",
+    "version": "1.0.0"
+  },
+  "eras": [
+    {
+      "id": "dialup",
+      "label": "The Dial-Up Era",
+      "dateRange": "1998–2003",
+      "summary": "Egypt's internet journey began with the corporatisation of Telecom Egypt and the creation of MCIT, culminating in the revolutionary Free Internet Model that made access affordable for millions.",
+      "events": [
+        {
+          "id": "telecom-egypt-1998",
+          "dateRange": "1998",
+          "title": "Corporatisation of Telecom Egypt",
+          "description": "Under Telecommunications Law No. 19 of 1998, the Arab Republic of Egypt National Telecommunications Organisation (ARENTO) was restructured and renamed Telecom Egypt, separating operational functions from regulatory oversight and setting the stage for eventual privatisation. By 1999, Egypt had approximately 6.4 million fixed telephone lines.",
+          "imageUrl": "images/events/000-telecom-egypt-1998/telecom-egypt-hq-building.jpg",
+          "imageAlt": "Telecom Egypt headquarters building in Cairo",
+          "imageCredit": "State Information Service, Egypt",
+          "sourceUrl": "https://sis.gov.eg/en/egypt/economy/egyptian-economy-sectors/communication-and-information-technology/",
+          "sourceLabel": "State Information Service, Egypt"
+        },
+        {
+          "id": "mcit-creation-1999",
+          "dateRange": "October 1999",
+          "title": "Creation of MCIT",
+          "description": "The Ministry of Communications and Information Technology (MCIT) was established under Minister Ahmed Nazif, signalling Egypt's commitment to ICT as a national development priority. Within four years, fixed lines grew from 6.4 million to 11.3 million, mobile subscribers soared from 654,000 to 5.5 million, internet users rose from 300,000 to 2.5 million, and international internet capacity jumped from 20 Mbit/s to 925 Mbit/s.",
+          "imageUrl": "images/events/001-mcit-creation-1999/mcit-ministry-building.jpg",
+          "imageAlt": "Ministry of Communications and Information Technology building in Smart Village, Cairo",
+          "imageCredit": "MCIT Egypt",
+          "sourceUrl": "https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=egypt&issue=03&lang=en&year=2004",
+          "sourceLabel": "ITU News — Building the Egyptian Information Society"
+        },
+        {
+          "id": "internet-cafes-1999",
+          "dateRange": "1999–2001",
+          "title": "Early Internet Cafés & ISP Boom",
+          "description": "Internet cafés became the primary access point for Egyptians, especially youth, as home PC penetration remained low. By April 2000, Egypt had approximately 1,251,000 cellular subscribers and a growing number of ISPs. Commercial ISPs began expanding rapidly after 1998, though internet penetration was still less than 1% of the population as of 2000.",
+          "imageUrl": "images/events/002-internet-cafes-1999/internet-cafe-alexandria-egypt.jpg",
+          "imageAlt": "An internet café in Cairo filled with young Egyptians browsing the web in the early 2000s",
+          "imageCredit": "ITU Egypt Case Study, 2001",
+          "sourceUrl": "https://www.itu.int/osg/csd/wtpf/wtpf2001/casestudies/egypt.pdf",
+          "sourceLabel": "ITU Egypt Case Study"
+        },
+        {
+          "id": "telecom-regulation-2003",
+          "dateRange": "2000–2003",
+          "title": "Telecom Regulation Law No. 10/2003 & NTRA Empowerment",
+          "description": "The Telecommunication Regulation Law No. 10/2003 empowered the National Telecom Regulatory Authority (NTRA) as the independent regulatory body overseeing Egypt's telecom sector. This law formalised Local Loop Unbundling, allowing competitive ISPs to offer broadband. By year-end 2002, there was 1 operator providing broadband access; by year-end 2003, there were 3.",
+          "imageUrl": "images/events/003-telecom-regulation-2003/ntra-building.jpg",
+          "imageAlt": "The National Telecom Regulatory Authority (NTRA) building in Egypt",
+          "imageCredit": "NTRA Egypt",
+          "sourceUrl": "https://mcit.gov.eg/en/TeleCommunications/Industry",
+          "sourceLabel": "MCIT — Telecommunications Industry"
+        },
+        {
+          "id": "free-internet-2002",
+          "dateRange": "January 2002",
+          "title": "The Free Internet Model",
+          "description": "MCIT brokered a landmark agreement abolishing ISP subscription fees. Users paid only the cost of a local telephone call (approximately USD $0.15–$0.20 per hour). Telecom Egypt retained 30% of call revenue while the remaining 70% went to the ISP. Internet users surged from approximately 1 million to 2.5 million within a year. Wired magazine reported: 'Egyptians Flock to New Net Plan' in June 2002.",
+          "imageUrl": "images/events/004-free-internet-2002/te-data-building.jpg",
+          "imageAlt": "TE Data building in Egypt",
+          "imageCredit": "TE Data Egypt",
+          "sourceUrl": "https://www.wired.com/2002/06/egyptians-flock-to-new-net-plan/",
+          "sourceLabel": "Wired — Egyptians Flock to New Net Plan"
+        },
+        {
+          "id": "penetration-5-percent-2004",
+          "dateRange": "2003–2004",
+          "title": "Internet Penetration Reaches 5%",
+          "description": "By 2003, Egypt had approximately 2.5 million internet users and internet penetration reached approximately 5% by 2004 according to World Bank data. International bandwidth capacity reached 925 Mbit/s. The country had over 200 licensed ISPs, though the market was consolidating. The e-readiness index was 3.19 in 2003 per UN ESCWA reporting.",
+          "imageUrl": "images/events/005-penetration-5-percent-2004/egypt-internet-penetration-chart.png",
+          "imageAlt": "Chart showing Egyptian internet user growth reaching 5% penetration by 2004",
+          "imageCredit": "World Bank / Statista",
+          "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG",
+          "sourceLabel": "World Bank — Internet Users, Egypt"
+        }
+      ]
+    },
+    {
+      "id": "broadband",
+      "label": "The Broadband Era",
+      "dateRange": "2004–2011",
+      "summary": "Egypt transitioned from dial-up to ADSL broadband, became a strategic submarine cable hub, and experienced dramatic internet growth — until the unprecedented January 2011 internet shutdown.",
+      "events": [
+        {
+          "id": "adsl-broadband-2004",
+          "dateRange": "2004",
+          "title": "ADSL Commercial Launch & Broadband Initiative",
+          "description": "Egypt's broadband market was embryonic in 2002 with zero ADSL lines. By April 2004, there were approximately 7,200 ADSL lines — 1 broadband line per 1,000 telephone lines, adding 1 new broadband user every 75 minutes. MCIT launched the 'Broadband Initiative' in 2004 to address barriers through subsidised ADSL modems and reduced monthly fees. TE Data (Telecom Egypt's data subsidiary) led the push.",
+          "imageUrl": "images/events/006-adsl-broadband-2004/man-plugging-ethernet-cable-wireless-router.jpg",
+          "imageAlt": "Man plugging in an ethernet cable to a wireless router",
+          "imageCredit": "Freepik",
+          "sourceUrl": "https://www.itu.int/ITU-D/treg/Events/Seminars/GSR/GSR05/Documents/S-I-Nour_TEData.pdf",
+          "sourceLabel": "ITU — Egypt's Broadband Market Development"
+        },
+        {
+          "id": "pc-for-every-home-2004",
+          "dateRange": "2002–2006",
+          "title": "\"PC for Every Home\" Initiative",
+          "description": "MCIT launched the 'PC for Every Home' initiative in late 2002, later expanding it alongside the 2004 Broadband Initiative to address low PC penetration that was capping internet growth. Subsidised PCs were bundled with ADSL subscriptions. This demand-side stimulus, combined with supply-side broadband price reductions, accelerated adoption significantly across Egyptian households.",
+          "imageUrl": "images/events/007-pc-for-every-home-2004/mcit-ministry-building.jpg",
+          "imageAlt": "MCIT (Ministry of Communications and Information Technology) building at Smart Village, Egypt",
+          "imageCredit": "MCIT",
+          "sourceUrl": "https://www.itu.int/ITU-D/treg/Events/Seminars/GSR/GSR05/Documents/S-I-Nour_TEData.pdf",
+          "sourceLabel": "ITU — Egypt's Broadband Market Development"
+        },
+        {
+          "id": "submarine-cables-2005",
+          "dateRange": "2005–2008",
+          "title": "Submarine Cable Upgrades — FLAG, SEA-ME-WE",
+          "description": "Egypt's strategic geographic position — bridging the Mediterranean and Red Sea — made it a vital submarine cable hub. Key cable systems landing in Egypt include FLAG (Fiber-optic Link Around the Globe), SEA-ME-WE-3, SEA-ME-WE-4, and IMEWE. These cables land at Mediterranean ports (Alexandria or Port Said) and Red Sea ports (Suez or Zaytiyah). By 2008, Egypt was a major transit point for Europe-to-Asia internet traffic.",
+          "imageUrl": "images/events/008-submarine-cables-2005/sea-me-we-3-route.png",
+          "imageAlt": "SEA-ME-WE-3 submarine cable route map passing through Egypt via Suez, connecting Europe to Asia",
+          "imageCredit": "J.P.Lon / Wikimedia Commons",
+          "sourceUrl": "https://www.submarinenetworks.com/en/systems/asia-europe-africa/smw6/",
+          "sourceLabel": "Submarine Networks — SEA-ME-WE-6"
+        },
+        {
+          "id": "social-media-2009",
+          "dateRange": "2009–2011",
+          "title": "Social Media Adoption & Political Organising",
+          "description": "The rapid growth of Facebook and Twitter usage in Egypt — particularly among youth — set the stage for the January 2011 revolution. Social media became a tool for political organisation, with groups like the 'We Are All Khaled Said' Facebook page playing a pivotal role. Egypt's Freedom House internet freedom rating at this time was 'partly free.'",
+          "imageUrl": "images/events/010-social-media-2009/tahrir-feb8-social-media.jpg",
+          "imageAlt": "Egyptian protesters using smartphones and social media platforms during political demonstrations",
+          "imageCredit": "Global Media Journal",
+          "sourceUrl": "https://www.globalmediajournal.com/open-access/the-internet-and-egypts-national-development.pdf",
+          "sourceLabel": "Global Media Journal — Internet and Egypt's National Development"
+        },
+        {
+          "id": "rising-penetration-2008",
+          "dateRange": "2008–2010",
+          "title": "Rising Internet Penetration to 24%",
+          "description": "Internet penetration grew steadily from 5% in 2004 to 24% in 2009. Mobile phone subscriptions exploded, with Vodafone Egypt, Mobinil/Orange, and Etisalat Misr driving competition. By 2010, Egypt had approximately 20 million internet users and was one of the largest internet markets in Africa and the Arab world.",
+          "imageUrl": "images/events/009-rising-penetration-2008/egypt-internet-users-statista.png",
+          "imageAlt": "Graph illustrating rapid internet penetration growth in Egypt from 5% to 24% between 2004 and 2010",
+          "imageCredit": "World Bank / Statista",
+          "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG",
+          "sourceLabel": "World Bank — Internet Users, Egypt"
+        },
+        {
+          "id": "internet-shutdown-2011",
+          "dateRange": "January 2011",
+          "title": "The January 2011 Internet Shutdown",
+          "description": "On 27–28 January 2011, in an unprecedented move, the Egyptian government ordered the near-complete shutdown of internet access. At 12:34 AM local time, five major ISPs simultaneously withdrew virtually all BGP routes within a 20-minute window. Approximately 3,500 individual BGP routes were withdrawn, leaving no valid paths for global traffic. BGPmon confirmed 88% of the 'Egyptian Internet' went offline. Only Noor Data Network initially remained connected. The internet was restored on 2 February 2011 after 5 days of blackout. Renesys described it as 'an action unprecedented in Internet history.'",
+          "imageUrl": "images/events/011-internet-shutdown-2011/arbor-networks-egypt-shutdown-graph.jpg",
+          "imageAlt": "Network traffic graph showing the dramatic drop to near-zero when Egypt's internet was shut down in January 2011",
+          "imageCredit": "Renesys / Arbor Networks",
+          "sourceUrl": "https://www.scientificamerican.com/article/egypt-internet-mubarak/",
+          "sourceLabel": "Scientific American — How Was Egypt's Internet Shut Off?"
+        },
+        {
+          "id": "post-shutdown-restoration-2011",
+          "dateRange": "February 2011",
+          "title": "Post-Shutdown Internet Restoration",
+          "description": "Internet service was restored on 2 February 2011 after five days of unprecedented blackout. The restoration occurred as international pressure mounted and the economic costs of the shutdown became apparent. The event prompted global discussions about internet governance and the vulnerability of centralised network architectures to government shutdowns.",
+          "imageUrl": "images/events/012-post-shutdown-restoration-2011/tahrir-celebration-feb11.png",
+          "imageAlt": "Celebrations in Cairo as internet connectivity was restored in Egypt on 2 February 2011",
+          "imageCredit": "BBC News / Al Jazeera",
+          "sourceUrl": "https://www.bbc.com/news/technology-12306041",
+          "sourceLabel": "BBC News — Egypt Severs Internet Connection"
+        }
+      ]
+    },
+    {
+      "id": "mobile-digital",
+      "label": "Mobile Web & Digital Egypt",
+      "dateRange": "2012–Present",
+      "summary": "Post-revolution Egypt embraced mobile broadband, launched 4G/LTE services, enacted cybersecurity legislation, and is now pursuing the 'Digital Egypt' vision with fibre-to-the-home and 5G deployment.",
+      "events": [
+        {
+          "id": "post-revolution-2012",
+          "dateRange": "2012–2014",
+          "title": "Post-Revolution Internet Renaissance",
+          "description": "After the revolution, internet access was quickly restored. Mobile broadband became the primary growth driver. Internet penetration rose from approximately 24% in 2011 to 33.9% by 2014 and continued climbing. However, Freedom House downgraded Egypt's internet freedom rating from 'partly free' to 'not free' in 2015 as government censorship and surveillance increased following the 2013 political changes.",
+          "imageUrl": "images/events/013-post-revolution-2012/statista.com.png",
+          "imageAlt": "Statista chart showing internet user penetration in Egypt over time",
+          "imageCredit": "Statista",
+          "sourceUrl": "https://www.statista.com/statistics/484939/internet-user-reach-egypt/",
+          "sourceLabel": "Statista — Internet Penetration in Egypt"
+        },
+        {
+          "id": "4g-lte-rollout-2017",
+          "dateRange": "2017",
+          "title": "4G/LTE Rollout",
+          "description": "Egypt's 4G LTE services were commercially launched in 2017 by all four mobile operators: Vodafone Egypt, Orange Egypt, Etisalat Misr, and WE (Telecom Egypt's mobile brand, launched in September 2017). WE's launch made Telecom Egypt a 'total telecom operator' for the first time, offering both fixed and mobile services. Internet penetration reached 45% by 2017.",
+          "imageUrl": "images/events/014-4g-lte-rollout-2017/we-telecom-egypt-logo.png",
+          "imageAlt": "4G LTE mobile tower and promotional materials from Egypt's 2017 nationwide rollout",
+          "imageCredit": "WE / Telecom Egypt",
+          "sourceUrl": "https://www.statista.com/statistics/484939/internet-user-reach-egypt/",
+          "sourceLabel": "Statista — Internet Penetration in Egypt"
+        },
+        {
+          "id": "cybercrime-law-2018",
+          "dateRange": "2018",
+          "title": "Cybercrime Law No. 175 of 2018",
+          "description": "Law No. 175 of 2018 (the 'Information Technology Crimes Law') was Egypt's principal legislation for combating cybercrimes. It defines and penalises hacking, unauthorised access, data breaches, and online fraud. It imposes obligations on service providers to retain data, protect user information, and cooperate with authorities. The law was criticised by human rights organisations for enabling surveillance and censorship — the government used it to block over 500 websites including news outlets.",
+          "imageUrl": "images/events/015-cybercrime-law-2018/parliament-of-egypt.jpg",
+          "imageAlt": "Parliament of Egypt (Parliament of Egypt) where Cybercrime Law No. 175 was enacted in 2018",
+          "imageCredit": "Parliament of Egypt House",
+          "sourceUrl": "https://eg.andersen.com/translation-law-175-2018/",
+          "sourceLabel": "Andersen Egypt — Law No. 175 of 2018"
+        },
+        {
+          "id": "digital-egypt-2018",
+          "dateRange": "2018–2023",
+          "title": "\"Digital Egypt\" Strategy & E-Government",
+          "description": "The 'Digital Egypt' initiative, spearheaded by MCIT under Minister Amr Talaat, encompasses four pillars: advanced infrastructure (5G, fibre, data centres), digitised public services (e-government, e-health, e-education), financial inclusion (digital payments, fintech), and innovation/skills (IT training, startup support). The Digital Egypt Portal provides over 130 online government services. Egypt's digital exports reached $7.4 billion over seven years, a 124% increase. The ICT sector achieved 14–16% annual growth, with ICT contribution to GDP rising from 3.2% to 6%.",
+          "imageUrl": "images/events/016-digital-egypt-2018/egypt_vision_2030.jpg",
+          "imageAlt": "Egypt Vision 2030 strategy graphic illustrating the Digital Egypt initiative and e-government transformation goals",
+          "imageCredit": "Egypt Vision 2030",
+          "sourceUrl": "https://aedic.eu/en/non-categorised/digital-egypt-2030-the-strategy-that-transforms-legacy-into-a-global-technology-hub/",
+          "sourceLabel": "AEDIC — Digital Egypt 2030"
+        },
+        {
+          "id": "ftth-expansion-2020",
+          "dateRange": "2020–2025",
+          "title": "Fibre-to-the-Home (FTTH) Expansion",
+          "description": "Egypt has been aggressively deploying fibre-optic infrastructure under the MCIT strategy. In mid-2024, Telecom Egypt and Hungary's 4iG Group formed a $600 million, ten-year joint venture to pass 6 million households with wholesale FTTH. The 'Haya Karima' (Decent Life) rural development initiative aims to connect 9.3 million village buildings to fibre. By 2030, MCIT aims for near-universal fibre coverage, replacing copper. Fixed broadband median speed reached 76.7 Mbps by early 2025.",
+          "imageUrl": "images/events/017-ftth-expansion-2020/haya-karima-fiber-village.jpg",
+"imageAlt": "A village built by the Haya Karima (Decent Life) initiative, bringing fibre-optic connectivity to rural Egypt",
+          "imageCredit": "Haya Karima Initiative",
+          "sourceUrl": "https://ts2.tech/en/egypts-internet-revolution-fiber-frenzy-5g-dreams-and-a-satellite-showdown/",
+          "sourceLabel": "TS2 Tech — Egypt's Internet Revolution"
+        },
+        {
+          "id": "5g-trials-2021",
+          "dateRange": "2021–2025",
+          "title": "5G Trials & Licensing",
+          "description": "The NTRA allocated 2600 MHz spectrum for mobile broadband from 2022 onward, with operators like Orange Egypt paying $440 million for 30 MHz. Telecom Egypt secured the first 5G spectrum license in 2024 for $150 million. As of early 2025, mobile data median speed was approximately 25 Mbps via 3G/4G. 5G commercial deployment is expected to begin in 2025–2026, marking Egypt's entry into the next generation of mobile connectivity.",
+          "imageUrl": "images/events/018-5g-trials-2021/egypt-5g-launch-pm-pyramids.jpg",
+          "imageAlt": "5G antenna tower being tested during Egypt's 5G trial programme in preparation for commercial deployment",
+          "imageCredit": "TS2 Tech / MCIT Egypt",
+          "sourceUrl": "https://ts2.tech/en/egypts-internet-revolution-fiber-frenzy-5g-dreams-and-a-satellite-showdown/",
+          "sourceLabel": "TS2 Tech — Egypt's Internet Revolution"
+        },
+        {
+          "id": "penetration-82-percent-2025",
+          "dateRange": "2025",
+          "title": "Internet Penetration Reaches 82%",
+          "description": "As of 2025, Egypt's internet penetration rate reached 81.9%, with approximately 96 million internet users. There were 116 million cellular mobile connections active. Outsourcing exports doubled from $2.4 billion in 2022 to $4.8 billion in 2025, with 240 companies in the outsourcing industry. The number of ICT service delivery centres grew to over 270 nationwide.",
+          "imageUrl": "images/events/019-penetration-82-percent-2025/statistic_online-penetration-in-egypt-2017-2025.png",
+          "imageAlt": "Infographic showing Egypt reaching 82% internet penetration with 96 million users in 2025",
+          "imageCredit": "Statista / DataReportal",
+          "sourceUrl": "https://www.statista.com/statistics/484939/internet-user-reach-egypt/",
+          "sourceLabel": "Statista — Internet Penetration in Egypt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+<!doctype html>
+<!--
+  index.html — Home Page: History of the Internet in Egypt
+  
+  Displays a hero section with title, CTA buttons, animated flag backdrop,
+  stats card, and benefit badges, followed by a vertical timeline showing
+  3 era cards rendered dynamically from data/data.json.
+  
+  @author Emad Attia
+  @version 1.0.0
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore the history of the internet in Egypt from 1998 to the present day, covering the Dial-Up Era, Broadband Era, and Mobile &amp; Digital Egypt."
+    />
+    <meta name="author" content="Emad Attia" />
+    <title>History of the Internet in Egypt</title>
+
+    <!-- Google Fonts: Cairo (Arabic-inspired geometric sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hugeicons Icon Font (free stroke-rounded set via CDN) -->
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================================================================
+       NAVIGATION — Sticky top bar with hamburger toggle on mobile
+       ================================================================ -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+          <!-- Site brand / logo -->
+          <a href="index.html" class="nav-brand"><img src="assets/egypt-eagle.svg" alt="" class="nav-eagle" aria-hidden="true"> Egypt Internet History</a>
+
+          <!-- Navigation links (hidden on mobile until hamburger is toggled) -->
+          <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="era1.html">Dial-Up Era</a></li>
+            <li><a href="era2.html">Broadband Era</a></li>
+            <li><a href="era3.html">Mobile &amp; Digital</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+
+          <!-- Hamburger menu button for mobile viewports -->
+          <button
+            class="hamburger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================================================================
+       MAIN CONTENT
+       ================================================================ -->
+    <main role="main">
+      <!-- Hero Section — populated by renderHero() in app.js -->
+      <section id="hero" class="hero">
+        <!-- Background video — looping Egyptian flag, no controls -->
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-hidden="true"
+        >
+          <source src="assets/flag.mp4" type="video/mp4" />
+        </video>
+        <!-- Gradient overlay — left opaque for text readability, right transparent -->
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <!-- Text content, CTAs, benefit badges -->
+          <div class="hero-text">
+            <h1 class="hero-title">The Internet in Egypt: <span class="nowrap">1998–Present</span></h1>
+            <p class="hero-subtitle">
+              Explore nearly three decades of digital transformation — from the
+              first dial-up connections to 5G and fibre-to-the-home. Discover
+              how Egypt became one of Africa's largest internet markets.
+            </p>
+
+            <!-- Call-to-action buttons -->
+            <div class="hero-cta">
+              <a href="#timeline" class="btn-primary"
+                ><i class="hgi-stroke hgi-discover-circle"></i> Explore
+                Timeline</a
+              >
+              <a href="about.html" class="btn-secondary"
+                >About This Project <i class="hgi-stroke hgi-arrow-right-02"></i
+              ></a>
+            </div>
+
+            <!-- Benefit badges row -->
+            <div class="benefit-badges">
+              <span class="badge"
+                ><i class="hgi-stroke hgi-global badge-icon"></i> 20+ Key
+                Events</span
+              >
+              <span class="badge"
+                ><i class="hgi-stroke hgi-user-group badge-icon"></i> 96M+
+                Users Today</span
+              >
+              <span class="badge"
+                ><i class="hgi-stroke hgi-calendar-02 badge-icon"></i> 3
+                Eras</span
+              >
+              <span class="badge"
+                ><i class="hgi-stroke hgi-link-01 badge-icon"></i> Fully
+                Sourced</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline Section — populated by renderHomePage() in app.js -->
+      <section id="timeline" class="timeline-section">
+        <div class="container">
+          <div class="timeline-header">
+            <h2>The Egyptian Internet Timeline</h2>
+            <p>
+              Three decades of digital transformation, from the first dial-up
+              connections to 5G and fibre-to-the-home.
+            </p>
+          </div>
+          <div class="timeline">
+            <!-- Era cards are dynamically rendered here by app.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+       FOOTER — 3-column layout
+       ================================================================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Column 1: Navigation links -->
+          <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="era1.html">Dial-Up Era</a></li>
+              <li><a href="era2.html">Broadband Era</a></li>
+              <li><a href="era3.html">Mobile &amp; Digital</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Project description -->
+          <div class="footer-col">
+            <h3>About This Project</h3>
+            <p>
+              This website documents the history of the internet in Egypt from
+              1998 to the present day. Created for CM1040 Web Development —
+              University of London.
+            </p>
+          </div>
+
+          <!-- Column 3: Sources & credits -->
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="about.html">Sources &amp; Credits</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Emad Attia</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================================================================
+       NOSCRIPT FALLBACK — shown when JavaScript is disabled
+       ================================================================ -->
+    <noscript>
+      <div class="noscript-banner" role="alert">
+        <p>
+          JavaScript is required to view the dynamic content on this website.
+          Please enable JavaScript in your browser settings.
+        </p>
+      </div>
+    </noscript>
+
+    <!-- ================================================================
+       SCRIPTS — validator.js must load before app.js
+       ================================================================ -->
+    <script src="js/validator.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

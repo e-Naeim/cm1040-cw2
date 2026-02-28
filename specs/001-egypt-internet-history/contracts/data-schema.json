@@ -1,0 +1,152 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://cm1040-egypt-internet/data-schema.json",
+  "title": "Egypt Internet History Data",
+  "description": "JSON Schema for data/data.json — the single data source for the CM1040 Egypt Internet History website. All historical event content is stored here and rendered dynamically via JavaScript.",
+  "type": "object",
+  "required": ["eras"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "description": "Optional metadata about the dataset",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Dataset title"
+        },
+        "author": {
+          "type": "string",
+          "description": "Dataset author / student name"
+        },
+        "lastUpdated": {
+          "type": "string",
+          "format": "date",
+          "description": "ISO 8601 date of last dataset update"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "description": "Semantic version of the dataset"
+        }
+      }
+    },
+    "eras": {
+      "type": "array",
+      "description": "Array of era objects, ordered chronologically. Each era groups related historical events.",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/Era"
+      }
+    }
+  },
+  "definitions": {
+    "Era": {
+      "type": "object",
+      "description": "A logical grouping of historical events within a defined time period of Egyptian internet history.",
+      "required": ["id", "label", "dateRange", "summary", "events"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": ["dialup", "broadband", "mobile-digital"],
+          "description": "Unique slug identifier for the era. Used for page filtering (era1.html filters for 'dialup', etc.)."
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Human-readable display name for the era, e.g., 'The Dial-Up Era'."
+        },
+        "dateRange": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable date range, e.g., '1998–2003' or '2012–Present'."
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "1–3 sentence overview of the era, displayed on the home page timeline card."
+        },
+        "heroImage": {
+          "type": "string",
+          "pattern": "^images/",
+          "description": "Optional relative path to a hero image for the era page header."
+        },
+        "events": {
+          "type": "array",
+          "description": "Array of event objects within this era, ordered chronologically.",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/Event"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "Event": {
+      "type": "object",
+      "description": "A single historical milestone within an era. Each event represents a key moment in Egyptian internet history.",
+      "required": [
+        "id",
+        "dateRange",
+        "title",
+        "description",
+        "imageUrl",
+        "imageAlt",
+        "imageCredit",
+        "sourceUrl",
+        "sourceLabel"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Unique slug identifier within the parent era, e.g., 'telecom-egypt-1998'."
+        },
+        "dateRange": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable date or date range, e.g., '1998', 'January 2011', '2017–2019'."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "description": "Short headline for the event, e.g., 'Corporatisation of Telecom Egypt'."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "1–3 paragraph narrative description of the event. May contain multiple sentences."
+        },
+        "imageUrl": {
+          "type": "string",
+          "pattern": "^images/",
+          "description": "Relative path to a locally stored image file, e.g., 'images/events/telecom-egypt-hq.jpg'."
+        },
+        "imageAlt": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Descriptive alt text for the image, sourced for screen reader accessibility."
+        },
+        "imageCredit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Attribution string for the image source."
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "URL to the reference source for fact verification."
+        },
+        "sourceLabel": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable source name, e.g., 'ITU Egypt Case Study'."
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

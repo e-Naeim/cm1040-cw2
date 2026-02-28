@@ -1,0 +1,870 @@
+<!doctype html>
+<!--
+  about.html — About This Project
+  
+  Static page providing project overview, design notes (Cairo font and
+  Egyptian flag palette rationale), media bibliography, and full
+  reference list in Harvard format. No dynamic data.json rendering.
+  
+  @author Emad Attia
+  @version 1.0.0
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About this project — learn about the design decisions, media sources, and academic references behind the History of the Internet in Egypt website."
+    />
+    <meta name="author" content="Emad Attia" />
+    <title>About — History of the Internet in Egypt</title>
+
+    <!-- Google Fonts: Cairo (Arabic-inspired geometric sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hugeicons Icon Font (free stroke-rounded set via CDN) -->
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================================================================
+       NAVIGATION — Sticky top bar with hamburger toggle on mobile
+       ================================================================ -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+          <!-- Site brand / logo -->
+          <a href="index.html" class="nav-brand"
+            ><img
+              src="assets/egypt-eagle.svg"
+              alt=""
+              class="nav-eagle"
+              aria-hidden="true"
+            />
+            Egypt Internet History</a
+          >
+
+          <!-- Navigation links (hidden on mobile until hamburger is toggled) -->
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="era1.html">Dial-Up Era</a></li>
+            <li><a href="era2.html">Broadband Era</a></li>
+            <li><a href="era3.html">Mobile &amp; Digital</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+          </ul>
+
+          <!-- Hamburger menu button for mobile viewports -->
+          <button
+            class="hamburger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================================================================
+       MAIN CONTENT
+       ================================================================ -->
+    <main role="main">
+      <!-- ============================================================
+         PROJECT OVERVIEW
+         ============================================================ -->
+      <section class="about-section">
+        <div class="container">
+          <h1>About This Project</h1>
+          <p>
+            This website was created by Emad Attia for CM1040 Web Development,
+            University of London. It documents the history of the internet in
+            Egypt from 1998 to the present day, tracing the country's digital
+            transformation across three distinct eras: the Dial-Up Era
+            (1998–2003), the Broadband Era (2004–2011), and the Mobile Web &amp;
+            Digital Egypt era (2012–present).
+          </p>
+          <p>
+            The site presents 20 historical milestones drawn from verified
+            academic and journalistic sources, stored in a single JSON data file
+            and rendered dynamically using vanilla JavaScript. Every fact is
+            linked to its original source for transparency and verifiability.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         DESIGN NOTES
+         ============================================================ -->
+      <section class="about-section">
+        <div class="container">
+          <h2>Design Notes</h2>
+
+          <h3>Typography — Cairo Font</h3>
+          <p>
+            The website uses
+            <a
+              href="https://fonts.google.com/specimen/Cairo"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Cairo</a
+            >
+            (Google Fonts) as its sole typeface. Cairo is an Arabic-inspired
+            geometric sans-serif designed by Mohamed Gaber at the Accademia di
+            Belle Arti di Urbino. It supports both Latin and Arabic scripts,
+            making it a culturally appropriate choice for a website documenting
+            Egyptian history. Three weights are used: 400 (regular) for body
+            text, 600 (semibold) for subheadings, and 700 (bold) for main
+            headings.
+          </p>
+
+          <h3>Colour Palette — Egyptian National Flag</h3>
+          <p>
+            The colour scheme is inspired by the Egyptian national flag, using
+            four primary colours:
+          </p>
+          <ul class="reference-list">
+            <li>
+              <strong>Red (<code>#B5244D</code>)</strong> — Used for primary
+              actions (CTA buttons), links, and accent highlights.
+            </li>
+            <li>
+              <strong>White (<code>#FFFFFF</code>)</strong> — Page backgrounds
+              and card surfaces, providing a clean reading experience.
+            </li>
+            <li>
+              <strong>Near-Black (<code>#0A0A0A</code>)</strong> — Body text
+              colour, ensuring maximum readability with a 19.5:1 contrast ratio
+              on white.
+            </li>
+            <li>
+              <strong>Gold (<code>#B79440</code>)</strong> — Eagle Gold,
+              inspired by the Eagle of Saladin on the flag. Used for decorative
+              accents (timeline line, nav highlights, footer headings) but never
+              for text on white backgrounds due to insufficient contrast
+              (2.5:1).
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         MEDIA BIBLIOGRAPHY
+         ============================================================ -->
+      <section class="about-section">
+        <div class="container">
+          <h2>Media Bibliography</h2>
+          <p>
+            The following table lists all images used on the website along with
+            their sources and licensing information. All images are stored
+            locally in the <code>images/events/</code> directory.
+          </p>
+
+          <table class="bibliography-table">
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Source</th>
+                <th>Licence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>telecom-egypt-hq-building.jpg</td>
+                <td>State Information Service, Egypt</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>mcit-ministry-building.jpg</td>
+                <td>MCIT Egypt</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>internet-cafe-alexandria-egypt.jpg</td>
+                <td>ITU Egypt Case Study, 2001</td>
+                <td>ITU / Educational Use</td>
+              </tr>
+              <tr>
+                <td>ntra-building.jpg</td>
+                <td>NTRA Egypt</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>te-data-building.jpg</td>
+                <td>TE Data Egypt</td>
+                <td>Editorial / Fair Use</td>
+              </tr>
+              <tr>
+                <td>egypt-internet-penetration-chart.png</td>
+                <td>World Bank / Statista</td>
+                <td>Open Data / Fair Use</td>
+              </tr>
+              <tr>
+                <td>man-plugging-ethernet-cable-wireless-router.jpg</td>
+                <td>Freepik</td>
+                <td>Freepik Licence / Fair Use</td>
+              </tr>
+              <tr>
+                <td>mcit-ministry-building.jpg</td>
+                <td>MCIT</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>sea-me-we-3-route.png</td>
+                <td>J.P.Lon / Wikimedia Commons</td>
+                <td>CC / Fair Use</td>
+              </tr>
+              <tr>
+                <td>tahrir-feb8-social-media.jpg</td>
+                <td>Global Media Journal</td>
+                <td>Academic / Fair Use</td>
+              </tr>
+              <tr>
+                <td>egypt-internet-users-statista.png</td>
+                <td>World Bank / Statista</td>
+                <td>Open Data / Fair Use</td>
+              </tr>
+              <tr>
+                <td>arbor-networks-egypt-shutdown-graph.jpg</td>
+                <td>Renesys / Arbor Networks</td>
+                <td>Editorial / Fair Use</td>
+              </tr>
+              <tr>
+                <td>tahrir-celebration-feb11.png</td>
+                <td>BBC News / Al Jazeera</td>
+                <td>Editorial / Fair Use</td>
+              </tr>
+              <tr>
+                <td>statista.com.png</td>
+                <td>Statista</td>
+                <td>Fair Use</td>
+              </tr>
+              <tr>
+                <td>we-telecom-egypt-logo.png</td>
+                <td>WE / Telecom Egypt</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>parliament-of-egypt.jpg</td>
+                <td>Parliament of Egypt House</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>egypt_vision_2030.jpg</td>
+                <td>Egypt Vision 2030</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>haya-karima-fiber-village.jpg</td>
+                <td>Haya Karima Initiative</td>
+                <td>Government / Fair Use</td>
+              </tr>
+              <tr>
+                <td>egypt-5g-launch-pm-pyramids.jpg</td>
+                <td>TS2 Tech / MCIT Egypt</td>
+                <td>Editorial / Fair Use</td>
+              </tr>
+              <tr>
+                <td>statistic_online-penetration-in-egypt-2017-2025.png</td>
+                <td>Statista / DataReportal</td>
+                <td>Fair Use</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============================================================
+         REFERENCES
+         ============================================================ -->
+      <section class="about-section">
+        <div class="container">
+          <h2>References</h2>
+          <p>
+            All sources used in researching and developing this website, listed
+            alphabetically in Harvard format:
+          </p>
+
+          <ul class="reference-list">
+            <li>
+              AEDIC (no date)
+              <em
+                >Digital Egypt 2030: The Strategy That Transforms Legacy into a
+                Global Technology Hub</em
+              >. Available at:
+              <a
+                href="https://aedic.eu/en/non-categorised/digital-egypt-2030-the-strategy-that-transforms-legacy-into-a-global-technology-hub/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://aedic.eu/en/non-categorised/digital-egypt-2030-the-strategy-that-transforms-legacy-into-a-global-technology-hub/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Al Jazeera (2011) 'When Egypt turned off the internet',
+              <em>Al Jazeera</em>, 28 January. Available at:
+              <a
+                href="https://www.aljazeera.com/news/2011/1/28/when-egypt-turned-off-the-internet"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.aljazeera.com/news/2011/1/28/when-egypt-turned-off-the-internet</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Andersen Egypt (no date)
+              <em>Translation of Law No. 175 of 2018</em>. Available at:
+              <a
+                href="https://eg.andersen.com/translation-law-175-2018/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://eg.andersen.com/translation-law-175-2018/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Ars Technica (2011) 'Amidst chaos and riots, Egypt turns off the
+              Internet', <em>Ars Technica</em>, 28 January. Available at:
+              <a
+                href="https://arstechnica.com/tech-policy/2011/01/amidst-chaos-and-riots-egypt-turns-off-the-internet/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://arstechnica.com/tech-policy/2011/01/amidst-chaos-and-riots-egypt-turns-off-the-internet/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              BBC News (2011) 'Egypt severs internet connection amid growing
+              unrest', <em>BBC News</em>, 28 January. Available at:
+              <a
+                href="https://www.bbc.com/news/technology-12306041"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.bbc.com/news/technology-12306041</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              CAIDA (2011)
+              <em
+                >Analysis of Country-wide Internet Outages Caused by
+                Censorship</em
+              >. Available at:
+              <a
+                href="https://www.caida.org/catalog/papers/2011_outages_censorship/outages_censorship.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.caida.org/catalog/papers/2011_outages_censorship/outages_censorship.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Daily News Egypt (2025) 'Egypt's digital exports reach $7.4bn over
+              seven years, communications minister', <em>Daily News Egypt</em>,
+              22 December. Available at:
+              <a
+                href="https://www.dailynewsegypt.com/2025/12/22/egypts-digital-exports-reach-7-4bn-over-seven-years-communications-minister/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.dailynewsegypt.com/2025/12/22/egypts-digital-exports-reach-7-4bn-over-seven-years-communications-minister/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              DataReportal (2025) <em>Digital 2025: Egypt</em>. Available at:
+              <a
+                href="https://datareportal.com/reports/digital-2025-egypt"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://datareportal.com/reports/digital-2025-egypt</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Developing Telecoms (2025) 'Telecom Egypt completes its two
+              landing points for SEA-ME-WE-6', <em>Developing Telecoms</em>, 3
+              July. Available at:
+              <a
+                href="https://developingtelecoms.com/telecom-technology/optical-fixed-networks/18721-telecom-egypt-completes-its-two-landing-points-for-sea-me-we-6.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://developingtelecoms.com/telecom-technology/optical-fixed-networks/18721-telecom-egypt-completes-its-two-landing-points-for-sea-me-we-6.html</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              FlagColorCodes (no date) <em>Egypt Flag Color Codes</em>.
+              Available at:
+              <a
+                href="https://www.flagcolorcodes.com/egypt"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.flagcolorcodes.com/egypt</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Global Media Journal (no date) Hamdy, N.N. 'The Internet and
+              Egypt's National Development'. Available at:
+              <a
+                href="https://www.globalmediajournal.com/open-access/the-internet-and-egypts-national-development.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.globalmediajournal.com/open-access/the-internet-and-egypts-national-development.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Google Fonts (no date) <em>Cairo</em>. Available at:
+              <a
+                href="https://fonts.google.com/specimen/Cairo"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://fonts.google.com/specimen/Cairo</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              GP Digital (2013) <em>Egypt's Evolving Media Landscape</em>.
+              Available at:
+              <a
+                href="https://www.gp-digital.org/wp-content/uploads/2013/10/Egypt.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.gp-digital.org/wp-content/uploads/2013/10/Egypt.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Grokipedia (no date)
+              <em
+                >Ministry of Communications and Information Technology
+                (Egypt)</em
+              >. Available at:
+              <a
+                href="https://grokipedia.com/page/Ministry_of_Communications_and_Information_Technology_(Egypt)"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://grokipedia.com/page/Ministry_of_Communications_and_Information_Technology_(Egypt)</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              HRW (2005)
+              <em
+                >Online Censorship in the Middle East and North Africa:
+                Egypt</em
+              >. Available at:
+              <a
+                href="https://www.hrw.org/reports/2005/mena1105/4.htm"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.hrw.org/reports/2005/mena1105/4.htm</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (2001) Kelly, T. <em>Egypt Case Study</em>. Available at:
+              <a
+                href="https://www.itu.int/osg/csd/wtpf/wtpf2001/casestudies/egypt.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.itu.int/osg/csd/wtpf/wtpf2001/casestudies/egypt.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (2004) Nazif, A. 'Building the Egyptian Information Society',
+              <em>ITU News</em>. Available at:
+              <a
+                href="https://www.itu.int/itunews/manager/display.asp?ext=html&ipage=egypt&issue=03&lang=en&year=2004"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.itu.int/itunews/manager/display.asp?ext=html&amp;ipage=egypt&amp;issue=03&amp;lang=en&amp;year=2004</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (2005) Nour, M.
+              <em>Egypt's Broadband Market Development Drivers</em>. Available
+              at:
+              <a
+                href="https://www.itu.int/ITU-D/treg/Events/Seminars/GSR/GSR05/Documents/S-I-Nour_TEData.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.itu.int/ITU-D/treg/Events/Seminars/GSR/GSR05/Documents/S-I-Nour_TEData.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (2016) <em>The Economic Impacts of Broadband in Egypt</em>.
+              Available at:
+              <a
+                href="https://www.itu.int/en/ITU-D/Regional-Presence/ArabStates/Documents/events/2016/EFF/Pres/S1-Broadband%20impact%20pres%202016.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.itu.int/en/ITU-D/Regional-Presence/ArabStates/Documents/events/2016/EFF/Pres/S1-Broadband%20impact%20pres%202016.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (2018) <em>Egypt National Cybersecurity Strategy</em>.
+              Available at:
+              <a
+                href="https://www.itu.int/en/ITU-D/Cybersecurity/Documents/National_Strategies_Repository/EgyptNational%20Cybersecurity%20Strategy-English%20version-18%20Nov%202018.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.itu.int/en/ITU-D/Cybersecurity/Documents/National_Strategies_Repository/EgyptNational%20Cybersecurity%20Strategy-English%20version-18%20Nov%202018.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (2023)
+              <em
+                >Egypt's Digital Transformation and Collaborative Regulation</em
+              >. Available at:
+              <a
+                href="https://digitalregulation.org/wp-content/uploads/22-00666_R3_Egypts-digital-transformation-and-collaborative-regulation_E-1.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://digitalregulation.org/wp-content/uploads/22-00666_R3_Egypts-digital-transformation-and-collaborative-regulation_E-1.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              ITU (no date) <em>Egypt ICT Case Studies</em>. Available at:
+              <a
+                href="https://www.itu.int/ITU-D/ict/cs/egypt/egypt.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.itu.int/ITU-D/ict/cs/egypt/egypt.html</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Knowledge Maze (2019) 'The Internet's Early History in Egypt: A
+              Conversation with Baher Esmat', 23 May. Available at:
+              <a
+                href="https://knowledgemaze.wordpress.com/2019/05/23/the-internets-early-history-in-egypt-a-conversation-with-baher-esmat/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://knowledgemaze.wordpress.com/2019/05/23/the-internets-early-history-in-egypt-a-conversation-with-baher-esmat/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              MCIT (no date) <em>Indicators</em>. Available at:
+              <a
+                href="https://mcit.gov.eg/en/Indicators"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://mcit.gov.eg/en/Indicators</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              MCIT (no date) <em>Telecommunications / Industry</em>. Available
+              at:
+              <a
+                href="https://mcit.gov.eg/en/TeleCommunications/Industry"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://mcit.gov.eg/en/TeleCommunications/Industry</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Media Ownership Monitor Egypt (no date) <em>Technology</em>.
+              Available at:
+              <a
+                href="https://egypt.mom-gmr.org/en/context/technology/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://egypt.mom-gmr.org/en/context/technology/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              SchemeColor (no date) <em>Egypt Flag Colors</em>. Available at:
+              <a
+                href="https://www.schemecolor.com/egypt-flag-colors.php"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.schemecolor.com/egypt-flag-colors.php</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Scientific American (2011) Greenemeier, L. 'How Was Egypt's
+              Internet Access Shut Off?', <em>Scientific American</em>, 28
+              January. Available at:
+              <a
+                href="https://www.scientificamerican.com/article/egypt-internet-mubarak/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.scientificamerican.com/article/egypt-internet-mubarak/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              SIS Egypt (no date)
+              <em>Communication and Information Technology</em>. Available at:
+              <a
+                href="https://sis.gov.eg/en/egypt/economy/egyptian-economy-sectors/communication-and-information-technology/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://sis.gov.eg/en/egypt/economy/egyptian-economy-sectors/communication-and-information-technology/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              SIS Egypt (no date) <em>National Cybersecurity Strategy</em>.
+              Available at:
+              <a
+                href="https://beta.sis.gov.eg/en/media-center/strategies/national-cybersecurity-strategy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://beta.sis.gov.eg/en/media-center/strategies/national-cybersecurity-strategy/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Statista (no date)
+              <em>Internet user penetration in Egypt from 2005 to 2028</em>.
+              Available at:
+              <a
+                href="https://www.statista.com/statistics/484939/internet-user-reach-egypt/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.statista.com/statistics/484939/internet-user-reach-egypt/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              SubCom (2025)
+              <em
+                >SEA-ME-WE-6 Subsea Cable Completes Two Landings and Crossing
+                Activities in Egypt</em
+              >, 2 July. Available at:
+              <a
+                href="https://www.subcom.com/documents/2025/SEA-ME-WE-6_Subsea_Cable_Completes_Two_Landings_and_Crossing_Activities_in_Egypt-2JULY2025.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.subcom.com/documents/2025/SEA-ME-WE-6_Subsea_Cable_Completes_Two_Landings_and_Crossing_Activities_in_Egypt-2JULY2025.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Submarine Networks (2025) 'SEA-ME-WE-6 completes its two landings
+              and crossing activities in Egypt', 3 July. Available at:
+              <a
+                href="https://www.submarinenetworks.com/en/systems/asia-europe-africa/smw6/sea-me-we-6-completes-its-two-landings-and-crossing-activities-in-egypt"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.submarinenetworks.com/en/systems/asia-europe-africa/smw6/sea-me-we-6-completes-its-two-landings-and-crossing-activities-in-egypt</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Techdirt (2002) Masnick, M. 'Internet Use In Egypt Grows With Free
+              ISPs', <em>Techdirt</em>, 8 September. Available at:
+              <a
+                href="https://techdirt.com/2002/09/08/internet-use-in-egypt-grows-with-free-isps"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://techdirt.com/2002/09/08/internet-use-in-egypt-grows-with-free-isps</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Telecom Egypt (no date) <em>Investor Relations</em>. Available at:
+              <a
+                href="https://www.ir.te.eg/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.ir.te.eg/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              TIME (2011) 'How Egypt Cut Off the Internet',
+              <em>TIME</em>, 28 January. Available at:
+              <a
+                href="https://techland.time.com/2011/01/28/how-egypt-cut-off-the-internet/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://techland.time.com/2011/01/28/how-egypt-cut-off-the-internet/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              TS2 Tech (2025) 'Egypt's Internet Revolution: Fiber Frenzy, 5G
+              Dreams, and a Satellite Showdown', March. Available at:
+              <a
+                href="https://ts2.tech/en/egypts-internet-revolution-fiber-frenzy-5g-dreams-and-a-satellite-showdown/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://ts2.tech/en/egypts-internet-revolution-fiber-frenzy-5g-dreams-and-a-satellite-showdown/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              UN ESCWA (2005)
+              <em>National Profile for the Information Society in Egypt</em>.
+              Available at:
+              <a
+                href="https://www.unescwa.org/sites/default/files/inline-files/Egypt_2005-E.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.unescwa.org/sites/default/files/inline-files/Egypt_2005-E.pdf</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              US Trade.gov (no date)
+              <em
+                >Egypt — Information and Communications Technology and Digital
+                Economy</em
+              >. Available at:
+              <a
+                href="https://www.trade.gov/country-commercial-guides/egypt-information-and-communications-technology-and-digital-economy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.trade.gov/country-commercial-guides/egypt-information-and-communications-technology-and-digital-economy</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              web.dev (no date) 'Best practices for fonts'. Available at:
+              <a
+                href="https://web.dev/articles/font-best-practices"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://web.dev/articles/font-best-practices</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Wikipedia (no date) <em>Internet in Egypt</em>. Available at:
+              <a
+                href="https://en.wikipedia.org/wiki/Internet_in_Egypt"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://en.wikipedia.org/wiki/Internet_in_Egypt</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Wired (2002) Palmgren, M. 'Egyptians Flock to New Net Plan',
+              <em>Wired</em>, June. Available at:
+              <a
+                href="https://www.wired.com/2002/06/egyptians-flock-to-new-net-plan/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.wired.com/2002/06/egyptians-flock-to-new-net-plan/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              Wired (2011) 'Egypt Shut Down Its Net With a Series of Phone
+              Calls', <em>Wired</em>, 28 January. Available at:
+              <a
+                href="https://www.wired.com/2011/01/egypt-isp-shutdown/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://www.wired.com/2011/01/egypt-isp-shutdown/</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+            <li>
+              World Bank (no date)
+              <em
+                >Individuals using the Internet (% of population) — Egypt, Arab
+                Rep.</em
+              >
+              Available at:
+              <a
+                href="https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG"
+                target="_blank"
+                rel="noopener noreferrer"
+                >https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG</a
+              >
+              (Accessed: 20 February 2026).
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+       FOOTER — 3-column layout
+       ================================================================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Column 1: Navigation links -->
+          <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="era1.html">Dial-Up Era</a></li>
+              <li><a href="era2.html">Broadband Era</a></li>
+              <li><a href="era3.html">Mobile &amp; Digital</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Project description -->
+          <div class="footer-col">
+            <h3>About This Project</h3>
+            <p>
+              This website documents the history of the internet in Egypt from
+              1998 to the present day. Created for CM1040 Web Development —
+              University of London.
+            </p>
+          </div>
+
+          <!-- Column 3: Sources & credits -->
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="about.html">Sources &amp; Credits</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Emad Attia</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================================================================
+       NOSCRIPT FALLBACK — shown when JavaScript is disabled
+       ================================================================ -->
+    <noscript>
+      <div class="noscript-banner" role="alert">
+        <p>
+          JavaScript is required to view the dynamic content on this website.
+          Please enable JavaScript in your browser settings.
+        </p>
+      </div>
+    </noscript>
+
+    <!-- ================================================================
+       SCRIPTS — validator.js must load before app.js (nav logic only)
+       ================================================================ -->
+    <script src="js/validator.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CM1040 Coursework Report — Emad Attia</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap");
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: "Source Sans 3", "Segoe UI", sans-serif;
+        font-size: 12pt;
+        line-height: 1.65;
+        color: #1a1a1a;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 40px 32px;
+      }
+      h1 { font-family: "Merriweather", Georgia, serif; font-size: 20pt; margin-bottom: 4px; text-align: center; }
+      .subtitle { text-align: center; font-size: 11pt; color: #555; margin-bottom: 6px; }
+      .author { text-align: center; font-size: 11pt; color: #333; margin-bottom: 24px; }
+      h2 { font-family: "Merriweather", Georgia, serif; font-size: 14pt; margin-top: 22px; margin-bottom: 8px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+      h3 { font-size: 11.5pt; font-weight: 700; margin-top: 14px; margin-bottom: 4px; }
+      p { margin-bottom: 10px; text-align: justify; }
+      ul, ol { margin-bottom: 10px; padding-left: 22px; }
+      li { margin-bottom: 3px; }
+      table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: 10.5pt; }
+      th, td { border: 1px solid #ccc; padding: 5px 8px; text-align: left; }
+      th { background: #f5f5f5; font-weight: 700; }
+      code { font-family: "Consolas", monospace; font-size: 10.5pt; background: #f4f4f4; padding: 1px 4px; border-radius: 3px; }
+      .page-break { page-break-before: always; }
+      @media print {
+        body { padding: 0; font-size: 11pt; }
+        h1 { font-size: 18pt; }
+        h2 { font-size: 13pt; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Internet in Egypt: 1998&ndash;Present</h1>
+    <p class="subtitle">CM1040 Web Development &mdash; University of London</p>
+    <p class="author">Emad Attia &bull; February 2026</p>
+
+    <!-- ============================================================ -->
+    <h2>A. Background Research</h2>
+
+    <p>
+      I chose Egypt because I grew up there and witnessed first-hand how internet access shaped everyday life&mdash;from queuing at dial-up cyber-caf&eacute;s in the early 2000s to streaming on 4G today. A personal connection felt important for producing authentic content.
+    </p>
+    <p>
+      Research began with primary institutional sources: the ITU&rsquo;s 2001 Egypt case study, MCIT official statistics, and World Bank internet-penetration data, then cross-referenced with quality journalism (Wired, BBC News, Ars Technica, Scientific American) and academic papers (CAIDA, Global Media Journal). In total, 48 sources were catalogued across 20 historical events in three eras:
+    </p>
+    <ul>
+      <li><strong>Dial-Up Era (1998&ndash;2003)</strong> &mdash; 6 events covering Telecom Egypt&rsquo;s corporatisation, MCIT creation, the Free Internet Model, early ISP growth, and regulatory reform.</li>
+      <li><strong>Broadband Era (2004&ndash;2011)</strong> &mdash; 6 events covering ADSL launch, submarine cables, rising penetration, social media adoption, and the January 2011 internet shutdown.</li>
+      <li><strong>Mobile &amp; Digital Egypt (2012&ndash;Present)</strong> &mdash; 8 events covering 4G rollout, cybercrime legislation, Digital Egypt strategy, FTTH expansion, 5G trials, and the SEA-ME-WE-6 cable landing.</li>
+    </ul>
+    <p>
+      Each event includes a date range, narrative description, at least two independent sources, a relevant image with attribution, and an image credit. This research formed <code>data/data.json</code> and the About page reference list (42 Harvard-format citations).
+    </p>
+
+    <!-- ============================================================ -->
+    <h2>B. Planning</h2>
+
+    <p>
+      Planning followed a staged approach aligned with the coursework specification. After research, I produced a structured plan dividing remaining work into clear deliverables:
+    </p>
+    <ol>
+      <li><strong>Information architecture:</strong> Five HTML pages&mdash;a home page with a visual timeline linking to three era-detail pages, plus an About page for design notes, media bibliography, and references.</li>
+      <li><strong>Data model:</strong> A single JSON file (<code>data/data.json</code>) containing an array of era objects, each holding an array of event objects with nine required fields (id, dateRange, title, description, imageUrl, imageAlt, imageCredit, sourceUrl, sourceLabel).</li>
+      <li><strong>Technology stack:</strong> Vanilla HTML5, CSS3, and JavaScript (ES6+)&mdash;no frameworks, no build tools. Content loaded via the Fetch API over HTTP (VS Code Live Server) and rendered using template literal functions, satisfying the template engine requirement.</li>
+      <li><strong>Responsive strategy:</strong> Mobile-first CSS with three breakpoints (mobile &le;767px, tablet 768&ndash;1023px, desktop &ge;1024px), using CSS Grid for page layouts and Flexbox for component layouts.</li>
+      <li><strong>Accessibility plan:</strong> Semantic HTML5 elements, ARIA landmarks, WCAG AA colour contrast, keyboard navigation, and <code>prefers-reduced-motion</code> support.</li>
+    </ol>
+    <p>
+      A task list tracked progress across eight phases, from research and wireframing through coding, validation, and final submission packaging.
+    </p>
+
+    <!-- ============================================================ -->
+    <h2>C. Development Process: Prototype Designs</h2>
+
+    <p>
+      Ten wireframe prototypes were created&mdash;desktop (1280px) and mobile (375px) layouts for each of the five pages. The wireframes established the following design system:
+    </p>
+    <ul>
+      <li><strong>Typography:</strong> Cairo (Google Fonts)&mdash;an Arabic-inspired geometric sans-serif by Mohamed Gaber, chosen for cultural relevance. Weights: 400, 600, 700.</li>
+      <li><strong>Colour palette:</strong> Inspired by the Egyptian flag&mdash;red (#B5244D) for primary actions, near-black (#0A0A0A) for text, white (#FFFFFF) for backgrounds, and gold (#B79440) for decorative accents. Gold is never used for text on white due to insufficient contrast (2.5:1).</li>
+      <li><strong>Layout patterns:</strong> Alternating left/right timeline cards on the home page; horizontal event cards (40% image, 60% text) on era pages; a three-column footer collapsing to single-column on mobile.</li>
+    </ul>
+    <p>
+      The prototypes were shown to two non-technical family members. Key feedback and actions taken:
+    </p>
+
+    <table>
+      <thead>
+        <tr><th>Reviewer</th><th>Feedback</th><th>Action Taken</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Father (55+)</td>
+          <td>Alternating timeline cards confusing; secondary CTA invisible on dark hero; footer links hard to see</td>
+          <td>Added contrasting red date-badge pills; increased secondary button border opacity; verified footer link contrast (5.3:1)</td>
+        </tr>
+        <tr>
+          <td>Mother (50+)</td>
+          <td>Hamburger menu unfamiliar; text too small on mobile; About page table cramped on phone</td>
+          <td>Validated aria-expanded implementation; set 14px minimum body text on mobile; reduced table cell padding and font for mobile fit</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- ============================================================ -->
+    <h2>D. Development Process: Developing the Code</h2>
+
+    <p>
+      The website consists of five HTML pages, one CSS file (1,596 lines), two JavaScript files (805 + 250 lines), and a JSON data file (254 lines). Key technical decisions:
+    </p>
+
+    <h3>Template Engine</h3>
+    <p>
+      JavaScript ES6 template literal functions serve as the template engine. Functions such as <code>renderTimelineCard()</code> and <code>renderEventCard()</code> accept a data object and return an HTML string. The rendered markup is injected into the DOM via <code>innerHTML</code>. This approach avoids external dependencies while fulfilling the coursework requirement for dynamic content rendering from JSON.
+    </p>
+
+    <h3>Data Pipeline</h3>
+    <p>
+      On page load, <code>app.js</code> uses the Fetch API to request <code>data/data.json</code> over HTTP. The response is parsed and passed through <code>validator.js</code>, which checks every era and event for the nine required fields. If a field is missing or the wrong type, a warning banner is rendered in place of that item. If the fetch or parse fails entirely, a full-page error banner appears. This defensive approach means the site degrades gracefully rather than breaking silently.
+    </p>
+
+    <h3>Routing &amp; Rendering</h3>
+    <p>
+      Each HTML page includes a <code>data-era</code> attribute or page identifier. On load, <code>app.js</code> reads the current page&rsquo;s filename, filters the appropriate era from the JSON data, and calls the relevant render function. The home page renders all three eras as timeline cards; each era page renders only its own events.
+    </p>
+
+    <h3>Animations &amp; Accessibility</h3>
+    <p>
+      Scroll-triggered fade-in animations use the Intersection Observer API: cards start with <code>opacity: 0</code> and a <code>translateY(20px)</code> offset, transitioning to visible when they enter the viewport. A <code>prefers-reduced-motion</code> media query disables all animations for users who request it. An <code>escapeHTML()</code> utility sanitises any rendered text as an XSS precaution, and all images have an <code>onerror</code> handler that swaps in a placeholder to prevent broken-image icons.
+    </p>
+
+    <!-- ============================================================ -->
+    <h2>E. Testing: Code Validation Reports and Actions Taken</h2>
+
+    <p>
+      All five HTML pages and the CSS file were validated using the W3C Nu HTML Checker (<code>validator.w3.org/nu/</code>) via its JSON API.
+    </p>
+
+    <h3>Initial Validation (Before Fixes)</h3>
+    <table>
+      <thead>
+        <tr><th>File</th><th>Errors</th><th>Warnings</th><th>Issue</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>index.html</td><td>1</td><td>2</td><td>Heading skip: <code>&lt;h4&gt;</code> in footer follows <code>&lt;h2&gt;</code>, skipping h3</td></tr>
+        <tr><td>era1.html</td><td>1</td><td>3</td><td>Heading skip: <code>&lt;h4&gt;</code> follows <code>&lt;h1&gt;</code>; section lacks heading</td></tr>
+        <tr><td>era2.html</td><td>1</td><td>3</td><td>Same as era1.html</td></tr>
+        <tr><td>era3.html</td><td>1</td><td>2</td><td>Heading skip: <code>&lt;h4&gt;</code> follows <code>&lt;h1&gt;</code></td></tr>
+        <tr><td>about.html</td><td>1</td><td>2</td><td>Heading skip: <code>&lt;h4&gt;</code> follows <code>&lt;h2&gt;</code></td></tr>
+        <tr><td>style.css</td><td>0</td><td>0</td><td>&mdash;</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Actions Taken</h3>
+    <ol>
+      <li><strong>Heading hierarchy fix:</strong> Changed all footer headings from <code>&lt;h4&gt;</code> to <code>&lt;h3&gt;</code> across all five pages, and updated the CSS selector <code>.footer-col h4</code> to <code>.footer-col h3</code>. This corrects the heading level skip.</li>
+      <li><strong>Section heading fix:</strong> Added a visually-hidden <code>&lt;h2 class="sr-only"&gt;Timeline Events&lt;/h2&gt;</code> to the events-container section on era pages. A <code>.sr-only</code> utility class (using <code>clip: rect(0,0,0,0)</code>) ensures the heading is accessible to screen readers without affecting visual layout.</li>
+    </ol>
+
+    <h3>Post-Fix Validation</h3>
+    <table>
+      <thead>
+        <tr><th>File</th><th>Errors</th><th>Warnings</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>index.html</td><td>0</td><td>0</td></tr>
+        <tr><td>era1.html</td><td>0</td><td>0</td></tr>
+        <tr><td>era2.html</td><td>0</td><td>0</td></tr>
+        <tr><td>era3.html</td><td>0</td><td>0</td></tr>
+        <tr><td>about.html</td><td>0</td><td>0</td></tr>
+        <tr><td>style.css</td><td>0</td><td>0</td></tr>
+      </tbody>
+    </table>
+    <p>
+      Remaining informational messages (trailing slashes on void elements, redundant ARIA roles on <code>&lt;nav&gt;</code> and <code>&lt;main&gt;</code>) are non-errors per the HTML Living Standard. The redundant <code>role="navigation"</code> and <code>role="main"</code> attributes were retained intentionally for compatibility with older assistive technology.
+    </p>
+
+    <!-- ============================================================ -->
+    <h2>F. Reflections on What I Learned</h2>
+
+    <p>
+      This project reinforced several important lessons. First, <strong>data-driven design pays off</strong>: by storing all 20 events in a single JSON file and rendering them through template functions, adding or editing content required no HTML changes&mdash;only data updates. This separation of content from presentation is a principle I will carry into future projects.
+    </p>
+    <p>
+      Second, <strong>validation should happen early, not last</strong>. The heading-hierarchy error I discovered during W3C validation was trivial to fix, but it highlighted how easy it is to introduce accessibility issues when building incrementally. Running the validator after every major change, rather than only at the end, would have caught this sooner.
+    </p>
+    <p>
+      Third, <strong>responsive design requires testing with real users</strong>. The wireframe feedback from family members revealed assumptions I had made as a developer&mdash;such as expecting everyone to recognise a hamburger menu icon. Their input directly improved the final product&rsquo;s usability.
+    </p>
+    <p>
+      Finally, I gained practical experience with the Fetch API, Intersection Observer, JSON validation, and defensive error handling&mdash;all of which go beyond the basic DOM manipulation covered in lectures. Building a complete multi-page site from scratch, without any framework, gave me a much deeper understanding of how HTML, CSS, and JavaScript work together to deliver a functional web application.
+    </p>
+  </body>
+</html>

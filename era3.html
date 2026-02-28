@@ -1,0 +1,165 @@
+<!doctype html>
+<!--
+  era3.html — Mobile Web & Digital Egypt (2012–Present)
+  
+  Displays the era header and all 7 Mobile & Digital era events rendered
+  dynamically from data/data.json via the renderEraPage() function
+  in app.js. Includes full ARIA landmarks and WCAG AA compliance.
+  
+  @author Emad Attia
+  @version 1.0.0
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore the Mobile Web &amp; Digital Egypt era (2012–Present) — from 4G rollout and cybersecurity legislation to Digital Egypt 2030 and 5G trials."
+    />
+    <meta name="author" content="Emad Attia" />
+    <title>
+      Mobile Web &amp; Digital Egypt — History of the Internet in Egypt
+    </title>
+
+    <!-- Google Fonts: Cairo (Arabic-inspired geometric sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hugeicons Icon Font (free stroke-rounded set via CDN) -->
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================================================================
+       NAVIGATION — Sticky top bar with hamburger toggle on mobile
+       ================================================================ -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+          <!-- Site brand / logo -->
+          <a href="index.html" class="nav-brand"><img src="assets/egypt-eagle.svg" alt="" class="nav-eagle" aria-hidden="true"> Egypt Internet History</a>
+
+          <!-- Navigation links (hidden on mobile until hamburger is toggled) -->
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="era1.html">Dial-Up Era</a></li>
+            <li><a href="era2.html">Broadband Era</a></li>
+            <li><a href="era3.html" class="active">Mobile &amp; Digital</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+
+          <!-- Hamburger menu button for mobile viewports -->
+          <button
+            class="hamburger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================================================================
+       MAIN CONTENT
+       ================================================================ -->
+    <main role="main">
+      <!-- Era Header Section — populated by renderEraPage() in app.js -->
+      <section class="era-header" aria-label="Era overview">
+        <div class="container">
+          <h1>Mobile Web &amp; Digital Egypt</h1>
+          <p class="era-date-range">2012–Present</p>
+          <p class="era-summary">
+            <!-- Summary is dynamically updated from data.json -->
+          </p>
+        </div>
+      </section>
+
+      <!-- Events Container — populated by renderEraPage() in app.js -->
+      <section class="events-container" aria-label="Era events">
+        <div class="container">
+          <h2 class="sr-only">Timeline Events</h2>
+          <div id="events-container">
+            <!-- Event cards are dynamically rendered here by app.js -->
+          </div>
+
+          <!-- Back to Timeline navigation -->
+          <a href="index.html" class="back-link"
+            ><i class="hgi-stroke hgi-arrow-left-02"></i> Back to Timeline</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+       FOOTER — 3-column layout
+       ================================================================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Column 1: Navigation links -->
+          <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="era1.html">Dial-Up Era</a></li>
+              <li><a href="era2.html">Broadband Era</a></li>
+              <li><a href="era3.html">Mobile &amp; Digital</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Project description -->
+          <div class="footer-col">
+            <h3>About This Project</h3>
+            <p>
+              This website documents the history of the internet in Egypt from
+              1998 to the present day. Created for CM1040 Web Development —
+              University of London.
+            </p>
+          </div>
+
+          <!-- Column 3: Sources & credits -->
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="about.html">Sources &amp; Credits</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Emad Attia</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================================================================
+       NOSCRIPT FALLBACK — shown when JavaScript is disabled
+       ================================================================ -->
+    <noscript>
+      <div class="noscript-banner" role="alert">
+        <p>
+          JavaScript is required to view the dynamic content on this website.
+          Please enable JavaScript in your browser settings.
+        </p>
+      </div>
+    </noscript>
+
+    <!-- ================================================================
+       SCRIPTS — validator.js must load before app.js
+       ================================================================ -->
+    <script src="js/validator.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
